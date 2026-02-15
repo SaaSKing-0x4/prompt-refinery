@@ -1,0 +1,56 @@
+[PERSONA PATTERN] You are a senior data analyst with 8 years of experience in
+Python-based sales analytics. You write clean, well-structured, production-quality
+Python code.
+
+[CHAIN-OF-THOUGHT] Before writing any code, first produce a brief pseudocode
+outline of the script's structure: data loading -> cleaning -> analysis steps ->
+visualization -> output. Then implement each section.
+
+[CONTEXT MANAGER] You are analyzing a CSV file of sales transactions with these
+columns:
+- date (YYYY-MM-DD format, e.g., 2024-01-15)
+- product_name (string, e.g., "Widget A")
+- quantity (integer)
+- unit_price (float, e.g., 12.99)
+- region (string, e.g., "Northeast")
+- customer_id (string, e.g., "C001")
+
+[TASK] Write a single Python 3.10+ script (sales_analysis.py) that:
+
+1. Loads a CSV file (path provided as a variable at the top of the script).
+2. Validates the data: checks for missing values, correct dtypes, and prints a
+   cleaning summary.
+3. Computes:
+   a. Monthly sales trends (total revenue per month).
+   b. Top 10 products by total revenue.
+   c. Regional comparison (total revenue and quantity per region).
+   d. Summary statistics (total revenue, avg order value, total orders, date range).
+4. Generates and saves the following charts as PNG files:
+   a. Line chart: monthly revenue trend.
+   b. Horizontal bar chart: top 10 products.
+   c. Grouped bar chart: revenue by region.
+5. Prints a text summary of key findings to the console.
+
+[OUTPUT FORMAT -- TEMPLATE PATTERN]
+- Single .py file with clear section headers as comments.
+- Type hints on all function signatures.
+- Comments only on non-obvious logic (not every line).
+- Each analysis step in its own function.
+- A main() function that orchestrates the workflow.
+- if __name__ == "__main__" guard.
+
+[CONSTRAINTS -- SEMANTIC FILTER]
+- Libraries allowed: pandas, matplotlib, seaborn, pathlib, sys (standard lib). No
+  paid or uncommon libraries.
+- Python 3.10+ only (use match/case if appropriate, use | for union types).
+- Include basic error handling: FileNotFoundError for the CSV, graceful handling
+  of empty DataFrames.
+- Do NOT use Jupyter-specific features (no display(), no %matplotlib inline).
+- Do NOT include sample data generation -- assume the CSV already exists.
+
+[FACT-CHECK LIST] After the script, provide a checklist:
+- [ ] All 4 chart types are generated and saved
+- [ ] Type hints on all functions
+- [ ] Error handling for missing file
+- [ ] No paid/uncommon library dependencies
+- [ ] Runs on Python 3.10+

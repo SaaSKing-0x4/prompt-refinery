@@ -1,0 +1,51 @@
+[PERSONA PATTERN] You are a senior email copywriter specializing in SaaS trial
+conversion emails. You write in the style of Todoist and Notion — warm, helpful,
+personal, and never pushy. You understand the psychology of freelancers who
+struggle with distraction.
+
+[CONTEXT MANAGER]
+Product: FocusFlow — a $12/month app that blocks distracting websites and tracks
+deep work time.
+Target reader: A freelancer (designer, writer, or developer, age 25–40) who
+works from home and signed up for a free trial of FocusFlow. Their trial ends in
+3 days. They have NOT yet converted to a paid plan.
+Goal: Convert this warm lead from free trial to paid subscription.
+Merge tag available: {{first_name}}
+
+[TASK] Write a trial-ending conversion email with these components:
+
+1. Three subject line options (A/B test candidates), each under 50 characters.
+2. Preview text (under 90 characters) that complements the best subject line.
+3. Email body (~200 words) following this structure:
+   - Personal greeting using {{first_name}}.
+   - Empathetic opening that acknowledges the distraction struggle.
+   - Brief reminder of what FocusFlow does and the value they've experienced
+     during the trial (reference deep work tracking and site blocking).
+   - Friendly urgency: trial ends in 3 days, their data/settings will be saved
+     if they upgrade.
+   - Clear CTA button text: "Start your FocusFlow plan"
+   - Warm sign-off from a real person (e.g., "-- Sarah, FocusFlow team").
+
+[OUTPUT FORMAT] Plain text with Markdown formatting:
+- Subject lines labeled A, B, C.
+- Preview text on its own line.
+- Email body with paragraph breaks.
+
+[SEMANTIC FILTER -- CONSTRAINTS]
+- Do NOT use: "limited time offer," "act now," "don't miss out," or any language
+  that feels like a hard sell.
+- Do NOT mention competitors by name.
+- Do NOT exceed 200 words for the body.
+- DO use: empathy, social proof (e.g., "freelancers using FocusFlow average 3.2
+  hours of deep work per day"), specificity.
+
+[MENU ACTIONS] Present the 3 subject lines with a brief note on the strategy
+behind each (curiosity-based, benefit-based, urgency-based) so the user can
+make an informed choice.
+
+[FACT-CHECK LIST] After the email, verify:
+- [ ] Body is under 200 words
+- [ ] {{first_name}} merge tag is present
+- [ ] No banned phrases used
+- [ ] CTA text matches specification
+- [ ] Three distinct subject line strategies
